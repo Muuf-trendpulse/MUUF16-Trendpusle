@@ -2,3 +2,12 @@
 
 .bottom{grid-template-columns:repeat(5,1fr)}.receiving{background:#0d1427;border:1px solid #27344f;border-radius:12px;padding:10px;margin:12px 0}.receiving p{margin:7px 0;color:#eaf0ff}.copy{border:1px solid #394968;background:#202d48;color:#e5edff;border-radius:8px;padding:5px 8px;float:right}.txnlabel{display:block;font-size:12px;color:#b8c5df;margin:12px 0 6px}.txninput{width:100%;background:#0d1427;border:1px solid #293650;border-radius:12px;padding:12px;color:#fff}.submitTxn{width:100%;margin-top:8px;border:0;border-radius:10px;background:#6f56ff;color:white;padding:12px;font-weight:700}.tutorial{margin:0 16px}.tutcard{margin:10px 0;padding:15px;background:#141d32;border:1px solid #283550;border-radius:15px}.tutcard p{color:#a9b7d4;font-size:13px;line-height:1.5;margin:7px 0 0}.hidden{display:none!important}
 .tutorial{padding:8px 0 24px}.tutcard{background:#121b32;border:1px solid #2d3a61;border-radius:16px;padding:16px;margin:10px 0}.tutcard p{color:#b7c3dd;margin:8px 0 0;line-height:1.5}.txninput{width:100%;box-sizing:border-box;padding:14px;border-radius:12px;background:#0b1020;color:#fff;border:1px solid #44527d;margin:8px 0}.txnlabel{display:block;margin-top:12px;color:#cbd5ef}.submitTxn{width:100%;margin:8px 0 14px}.note{line-height:1.45}
+
+#dbStatus[data-state="ok"]{color:#63e8ce}#dbStatus[data-state="pending"]{color:#e9c46a}#dbStatus[data-state="error"]{color:#ff8585}.empty-state{padding:20px;border:1px dashed #465474;border-radius:16px;background:#141d32;color:#eff3ff}.empty-state p{color:#aeb9d4;line-height:1.5;margin-bottom:0}.score small{display:block}.hero .tag #dbStatus{letter-spacing:0;text-transform:none;font-weight:600}
+
+/* Idea Studio options */
+.studio-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}
+.studio-options label{display:block;color:#aeb9d4;font-size:11px}
+.studio-options select{display:block;width:100%;margin-top:5px;background:#0d1427;border:1px solid #293650;border-radius:10px;padding:10px;color:#eef3ff}
+.ideas{margin-top:12px;padding:12px;background:#0d1427;border:1px solid #293650;border-radius:12px}
+@media(max-width:360px){.studio-options{grid-template-columns:1fr}}
